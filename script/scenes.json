@@ -1,0 +1,83 @@
+{
+  "title": "BATTERY HEALTH",
+  "brand": "FIELD NOTES / 04",
+  "scenes": [
+    {
+      "id": "health-is-a-story",
+      "eyebrow": "01 / THE SIGNAL",
+      "title": "Your battery tells a story.",
+      "subtitle": "That single health number is the sum of thousands of tiny decisions.",
+      "narration": "Your battery doesn't age overnight. This tiny health number is the result of thousands of charging decisions.",
+      "accent": "mint",
+      "layers": [
+        { "label": "MAX CAPACITY", "value": "87%", "detail": "vs. when new", "status": "STABLE" },
+        { "label": "CYCLE COUNT", "value": "642", "detail": "full charge cycles", "status": "NORMAL" },
+        { "label": "PEAK POWER", "value": "READY", "detail": "performance capability", "status": "ACTIVE" }
+      ],
+      "stats": [
+        { "label": "MAX CAPACITY", "value": 87, "suffix": "%", "delta": "-13% since new" },
+        { "label": "CYCLE COUNT", "value": 642, "suffix": "", "delta": "full charge cycles" }
+      ],
+      "cues": ["battery", "doesn't", "age", "overnight", "charging", "decisions"],
+      "retention": false
+    },
+    {
+      "id": "chemistry-of-wear",
+      "eyebrow": "02 / THE CHEMISTRY",
+      "title": "Heat is the hidden tax.",
+      "subtitle": "Deep drains, high temperatures, and time at 100% all accelerate wear.",
+      "narration": "Lithium-ion cells wear from heat, deep discharges, and time at full charge. Optimized charging gives the chemistry room to breathe.",
+      "accent": "amber",
+      "layers": [
+        { "label": "THERMAL LOAD", "value": "32°", "detail": "warmth compounds wear", "status": "WATCH" },
+        { "label": "DEEP DRAINS", "value": "0—5%", "detail": "avoid frequent extremes", "status": "REDUCE" },
+        { "label": "OVERNIGHT", "value": "OPTIMIZE", "detail": "finish near wake-up", "status": "SMART" }
+      ],
+      "stats": [
+        { "label": "HEAT", "value": 32, "suffix": "°C", "delta": "cooler lasts longer" },
+        { "label": "CHARGE", "value": 80, "suffix": "%", "delta": "overnight cap example" }
+      ],
+      "cues": ["lithium-ion", "heat", "deep", "discharges", "full", "breathe"],
+      "retention": false
+    },
+    {
+      "id": "read-the-diagnostics",
+      "eyebrow": "03 / THE DIAGNOSTICS",
+      "title": "Read the whole dashboard.",
+      "subtitle": "Capacity, cycle count, and peak performance answer different questions.",
+      "narration": "Check maximum capacity, cycle count, and peak performance together. One percentage can't tell the whole story.",
+      "accent": "blue",
+      "layers": [
+        { "label": "CAPACITY", "value": "87%", "detail": "how much charge remains", "status": "TREND" },
+        { "label": "CYCLES", "value": "642", "detail": "how hard cells have worked", "status": "LIFETIME" },
+        { "label": "PERFORMANCE", "value": "PEAK", "detail": "power delivery capability", "status": "CHECK" }
+      ],
+      "stats": [
+        { "label": "SIGNALS", "value": 3, "suffix": "", "delta": "read them together" },
+        { "label": "CONFIDENCE", "value": 1, "suffix": "×", "delta": "one number isn't enough" }
+      ],
+      "cues": ["maximum", "capacity", "cycle", "count", "peak", "story"],
+      "retention": true,
+      "retentionPoints": [98, 79, 71, 66, 62, 59, 57, 55, 53]
+    },
+    {
+      "id": "small-habits-compound",
+      "eyebrow": "04 / THE ROUTINE",
+      "title": "Small habits compound.",
+      "subtitle": "Keep it cool. Skip the zero-to-100 marathons. Let optimized charging help.",
+      "narration": "Keep your phone cool, avoid zero-to-one-hundred marathons, and let adaptive charging finish overnight. Small habits compound.",
+      "accent": "mint",
+      "layers": [
+        { "label": "COOL", "value": "SHADE", "detail": "avoid hot cars & direct sun", "status": "DAILY" },
+        { "label": "STEADY", "value": "20—80", "detail": "skip deep discharge cycles", "status": "EASY" },
+        { "label": "ADAPTIVE", "value": "ON", "detail": "charge around your routine", "status": "REPEAT" }
+      ],
+      "stats": [
+        { "label": "EFFORT", "value": 3, "suffix": "×", "delta": "simple daily habits" },
+        { "label": "PAYOFF", "value": 100, "suffix": "%", "delta": "more informed charging" }
+      ],
+      "cues": ["keep", "cool", "avoid", "marathons", "adaptive", "compound"],
+      "retention": false
+    }
+  ]
+}

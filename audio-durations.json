@@ -1,0 +1,133 @@
+{
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "health-is-a-story",
+      "file": "audio/health-is-a-story.mp3",
+      "durationSeconds": 6.765714,
+      "frames": 203,
+      "cues": [
+        {
+          "word": "battery",
+          "frame": 0
+        },
+        {
+          "word": "doesn't",
+          "frame": 40
+        },
+        {
+          "word": "age",
+          "frame": 81
+        },
+        {
+          "word": "overnight",
+          "frame": 121
+        },
+        {
+          "word": "charging",
+          "frame": 162
+        },
+        {
+          "word": "decisions",
+          "frame": 202
+        }
+      ]
+    },
+    {
+      "id": "chemistry-of-wear",
+      "file": "audio/chemistry-of-wear.mp3",
+      "durationSeconds": 8.85551,
+      "frames": 266,
+      "cues": [
+        {
+          "word": "lithium-ion",
+          "frame": 0
+        },
+        {
+          "word": "heat",
+          "frame": 53
+        },
+        {
+          "word": "deep",
+          "frame": 106
+        },
+        {
+          "word": "discharges",
+          "frame": 159
+        },
+        {
+          "word": "full",
+          "frame": 212
+        },
+        {
+          "word": "breathe",
+          "frame": 265
+        }
+      ]
+    },
+    {
+      "id": "read-the-diagnostics",
+      "file": "audio/read-the-diagnostics.mp3",
+      "durationSeconds": 8.019592,
+      "frames": 241,
+      "cues": [
+        {
+          "word": "maximum",
+          "frame": 0
+        },
+        {
+          "word": "capacity",
+          "frame": 48
+        },
+        {
+          "word": "cycle",
+          "frame": 96
+        },
+        {
+          "word": "count",
+          "frame": 144
+        },
+        {
+          "word": "peak",
+          "frame": 192
+        },
+        {
+          "word": "story",
+          "frame": 240
+        }
+      ]
+    },
+    {
+      "id": "small-habits-compound",
+      "file": "audio/small-habits-compound.mp3",
+      "durationSeconds": 8.881633,
+      "frames": 267,
+      "cues": [
+        {
+          "word": "keep",
+          "frame": 0
+        },
+        {
+          "word": "cool",
+          "frame": 53
+        },
+        {
+          "word": "avoid",
+          "frame": 106
+        },
+        {
+          "word": "marathons",
+          "frame": 160
+        },
+        {
+          "word": "adaptive",
+          "frame": 213
+        },
+        {
+          "word": "compound",
+          "frame": 266
+        }
+      ]
+    }
+  ]
+}
